@@ -18,7 +18,7 @@ binding = "HYPERDRIVE"
 id = "0a8d985f9f004717a15f752b6b05584c" # wrangler hyperdrive create で発行されたID
 
 [triggers]
-crons = ["0 11 * * *"] # 毎日 11:00 UTC ＝ 日本時間 20:00
+# crons = ["0 11 * * *"] # 毎日 11:00 UTC ＝ 日本時間 20:00
 
 # 実行ログの出力
 [observability.logs]
